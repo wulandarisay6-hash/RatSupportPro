@@ -1,0 +1,985 @@
+build	Setup Android SDK	﻿2026-12-20T19:58:56.7024594Z ##[group]Run android-actions/setup-android@v3
+build	Setup Android SDK	2026-12-20T19:58:56.7025092Z with:
+build	Setup Android SDK	2026-12-20T19:58:56.7025276Z   cmdline-tools-version: 12266719
+build	Setup Android SDK	2026-12-20T19:58:56.7025500Z   accept-android-sdk-licenses: true
+build	Setup Android SDK	2026-12-20T19:58:56.7025737Z   log-accepted-android-sdk-licenses: true
+build	Setup Android SDK	2026-12-20T19:58:56.7025987Z   packages: tools platform-tools
+build	Setup Android SDK	2026-12-20T19:58:56.7026187Z env:
+build	Setup Android SDK	2026-12-20T19:58:56.7026429Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Setup Android SDK	2026-12-20T19:58:56.7026813Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Setup Android SDK	2026-12-20T19:58:56.7027110Z ##[endgroup]
+build	Setup Android SDK	2026-12-20T19:58:56.7644321Z Found preinstalled sdkmanager in /usr/local/lib/android/sdk/cmdline-tools/latest with following source.properties:
+build	Setup Android SDK	2026-12-20T19:58:56.7645223Z Pkg.Revision=20.0
+build	Setup Android SDK	2026-12-20T19:58:56.7645526Z Pkg.Path=cmdline-tools;20.0
+build	Setup Android SDK	2026-12-20T19:58:56.7645892Z Pkg.Desc=Android SDK Command-line Tools
+build	Setup Android SDK	2026-12-20T19:58:56.7646135Z 
+build	Setup Android SDK	2026-12-20T19:58:56.7646329Z Wrong version in preinstalled sdkmanager
+build	Setup Android SDK	2026-12-20T19:58:56.7647224Z Downloading commandline tools from https://dl.google.com/android/repository/commandlinetools-linux-12266719_latest.zip
+build	Setup Android SDK	2026-12-20T19:58:57.4437442Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/ad06e5cf-9afa-4a29-a3eb-ed1eb972cff9
+build	Setup Android SDK	2026-12-20T19:58:58.1149597Z Accepting Android SDK licenses
+build	Setup Android SDK	2026-12-20T19:58:58.1155118Z [command]/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager --licenses
+build	Setup Android SDK	2026-12-20T19:59:00.5499873Z Loading local repository...                                                     
+build	Setup Android SDK	2026-12-20T19:59:00.5502907Z [=========                              ] 25% Loading local repository...       
+build	Setup Android SDK	2026-12-20T19:59:01.6309711Z [=========                              ] 25% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:01.9329508Z [==========                             ] 26% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:01.9330466Z [============                           ] 31% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:01.9662169Z [============                           ] 32% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:01.9679045Z [=============                          ] 33% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:01.9959899Z [=============                          ] 35% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:01.9979367Z [==============                         ] 36% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0039295Z [==============                         ] 37% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0079801Z [===============                        ] 38% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0696553Z [===============                        ] 39% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0709638Z [================                       ] 40% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0828656Z [================                       ] 41% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0831559Z [================                       ] 42% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0931699Z [=================                      ] 44% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.0949933Z [=================                      ] 45% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1009442Z [==================                     ] 46% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1039826Z [==================                     ] 47% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1096288Z [===================                    ] 48% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1097140Z [===================                    ] 49% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1171820Z [====================                   ] 50% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1172709Z [====================                   ] 51% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1250931Z [====================                   ] 53% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1255981Z [=====================                  ] 54% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1348503Z [=====================                  ] 55% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1352269Z [======================                 ] 56% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1589284Z [======================                 ] 57% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1608886Z [=======================                ] 58% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1700004Z [=======================                ] 59% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1728991Z [========================               ] 60% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1817166Z [========================               ] 61% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1818538Z [=========================              ] 63% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1909215Z [=========================              ] 64% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.1912394Z [=========================              ] 65% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2140733Z [==========================             ] 66% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2141681Z [==========================             ] 67% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2249758Z [===========================            ] 68% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2259241Z [===========================            ] 69% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2342960Z [============================           ] 70% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2345231Z [============================           ] 72% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2644218Z [=============================          ] 73% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2670505Z [=============================          ] 74% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2727469Z [=============================          ] 75% Fetch remote repository...        
+build	Setup Android SDK	2026-12-20T19:59:02.2846336Z [=============================          ] 75% Computing updates...              
+build	Setup Android SDK	2026-12-20T19:59:02.2848735Z [=======================================] 100% Computing updates...             
+build	Setup Android SDK	2026-12-20T19:59:02.3171178Z 7 of 8 SDK package licenses not accepted.
+build	Setup Android SDK	2026-12-20T19:59:02.3172082Z Review licenses that have not been accepted (y/N)? 
+build	Setup Android SDK	2026-12-20T19:59:02.3172727Z 1/7: License android-googletv-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3173208Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3173721Z Terms and Conditions
+build	Setup Android SDK	2026-12-20T19:59:02.3174060Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3174474Z This is the Google TV Add-on for the Android Software Development Kit License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3174873Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3175073Z 1. Introduction
+build	Setup Android SDK	2026-12-20T19:59:02.3175292Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3176601Z 1.1 The Google TV Add-on for the Android Software Development Kit (referred to in this License Agreement as the "Google TV Add-on" and specifically including the Android system files, packaged APIs, and Google APIs add-ons) is licensed to you subject to the terms of this License Agreement. This License Agreement forms a legally binding contract between you and Google in relation to your use of the Google TV Add-on.
+build	Setup Android SDK	2026-12-20T19:59:02.3178721Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3179529Z 1.2 "Google" means Google Inc., a Delaware corporation with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States.
+build	Setup Android SDK	2026-12-20T19:59:02.3180423Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3180696Z 2. Accepting this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3181075Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3181840Z 2.1 In order to use the Google TV Add-on, you must first agree to this License Agreement. You may not use the Google TV Add-on if you do not accept this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3182721Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3183022Z 2.2 You can accept this License Agreement by:
+build	Setup Android SDK	2026-12-20T19:59:02.3183809Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3184329Z (A) clicking to accept or agree to this License Agreement, where this option is made available to you; or
+build	Setup Android SDK	2026-12-20T19:59:02.3184976Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3185757Z (B) by actually using the Google TV Add-on. In this case, you agree that use of the Google TV Add-on constitutes acceptance of the License Agreement from that point onwards.
+build	Setup Android SDK	2026-12-20T19:59:02.3186663Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3188018Z 2.3 You may not use the Google TV Add-on and may not accept the Licensing Agreement if you are a person barred from receiving the Google TV Add-on under the laws of the United States or other countries including the country in which you are resident or from which you use the Google TV Add-on.
+build	Setup Android SDK	2026-12-20T19:59:02.3195314Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3208021Z 2.4 If you are agreeing to be bound by this License Agreement on behalf of your employer or other entity, you represent and warrant that you have full legal authority to bind your employer or such entity to this License Agreement. If you do not have the requisite authority, you may not accept the Licensing Agreement or use the Google TV Add-on on behalf of your employer or other entity.
+build	Setup Android SDK	2026-12-20T19:59:02.3209907Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3210231Z 3. Google TV Add-on License from Google
+build	Setup Android SDK	2026-12-20T19:59:02.3210630Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3211769Z 3.1 Subject to the terms of this License Agreement, Google grants you a limited, worldwide, royalty-free, non- assignable and non-exclusive license to use the Google TV Add-on solely to develop applications to run on the Google TV platform.
+build	Setup Android SDK	2026-12-20T19:59:02.3213025Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3215005Z 3.2 You agree that Google or third parties own all legal right, title and interest in and to the Google TV Add-on, including any Intellectual Property Rights that subsist in the Google TV Add-on. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3220133Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3222961Z 3.3 Except to the extent required by applicable third party licenses, you may not copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the Google TV Add-on or any part of the Google TV Add-on. Except to the extent required by applicable third party licenses, you may not load any part of the Google TV Add-on onto a mobile handset, television, or any other hardware device except a personal computer, combine any part of the Google TV Add-on with other software, or distribute any software or device incorporating a part of the Google TV Add-on.
+build	Setup Android SDK	2026-12-20T19:59:02.3225872Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3226939Z 3.4 Use, reproduction and distribution of components of the Google TV Add-on licensed under an open source software license are governed solely by the terms of that open source software license and not this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3235563Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3238067Z 3.5 You agree that the form and nature of the Google TV Add-on that Google provides may change without prior notice to you and that future versions of the Google TV Add-on may be incompatible with applications developed on previous versions of the Google TV Add-on. You agree that Google may stop (permanently or temporarily) providing the Google TV Add-on (or any features within the Google TV Add-on) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3240167Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3241694Z 3.6 Nothing in this License Agreement gives you a right to use any of Google's or it’s licensors’ trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Setup Android SDK	2026-12-20T19:59:02.3242713Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3243562Z 3.7 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the Google TV Add-on.
+build	Setup Android SDK	2026-12-20T19:59:02.3244887Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3245247Z 4. Use of the Google TV Add-on by You
+build	Setup Android SDK	2026-12-20T19:59:02.3245622Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3246775Z 4.1 Google agrees that it obtains no right, title or interest from you (or your licensors) under this License Agreement in or to any software applications that you develop using the Google TV Add-on, including any intellectual property rights that subsist in those applications.
+build	Setup Android SDK	2026-12-20T19:59:02.3248213Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3249926Z 4.2 You agree to use the Google TV Add-on and write applications only for purposes that are permitted by (a) this License Agreement and (b) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Setup Android SDK	2026-12-20T19:59:02.3254152Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3257601Z 4.3 You agree that if you use the Google TV Add-on to develop applications for general public users, you will protect the privacy and legal rights of those users. If the users provide you with user names, passwords, or other login information or personal information, your must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If the user provides your application with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, the user has given you explicit permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3262727Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3264660Z 4.4 You agree that you will not engage in any activity with the Google TV Add-on, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of any third party including, but not limited to, Google, Multichannel Video Program Distributors or any mobile communications carrier.
+build	Setup Android SDK	2026-12-20T19:59:02.3271437Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3273242Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through the Google TV platform and/or applications for the Google TV platform, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Setup Android SDK	2026-12-20T19:59:02.3286489Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3288537Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under this License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Setup Android SDK	2026-12-20T19:59:02.3297369Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3297743Z 5. Your Developer Credentials
+build	Setup Android SDK	2026-12-20T19:59:02.3298310Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3299637Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3303087Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3303411Z 6. Privacy and Information
+build	Setup Android SDK	2026-12-20T19:59:02.3303780Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3306043Z 6.1 In order to continually innovate and improve the Google TV Add-on, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the Google TV Add-on are being used and how they are being used. Before any of this information is collected, the Google TV Add-on will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Setup Android SDK	2026-12-20T19:59:02.3311025Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3312071Z 6.2 The data collected is examined in the aggregate to improve the Google TV Add-on and is maintained in accordance with Google's Privacy Policy.
+build	Setup Android SDK	2026-12-20T19:59:02.3312952Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3313294Z 7. Third Party Applications for the Google TV Platform
+build	Setup Android SDK	2026-12-20T19:59:02.3313756Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3316051Z 7.1 If you use the Google TV Add-on to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Setup Android SDK	2026-12-20T19:59:02.3325489Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3327476Z 7.2 You should be aware the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Setup Android SDK	2026-12-20T19:59:02.3329790Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3330860Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party. In that case, this License Agreement does not affect your legal relationship with these third parties.
+build	Setup Android SDK	2026-12-20T19:59:02.3331694Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3331921Z 8. Using Google TV APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3332370Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3334745Z 8.1 If you use any Google TV API to retrieve data from Google, you acknowledge that the data (“Google TV API Content”) may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service. Some portions of the Google TV API Content are licensed to Google by third parties, including but not limited to Tribune Media Services
+build	Setup Android SDK	2026-12-20T19:59:02.3336524Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3337233Z 8.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3338156Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3338634Z 8.3 Except as explicitly permitted in Section 3 (Google TV Add-on License from Google), you must:
+build	Setup Android SDK	2026-12-20T19:59:02.3339282Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3340106Z (a) not modify nor format the Google TV API Content except to the extent reasonably and technically necessary to optimize the display such Google TV API Content in your application;
+build	Setup Android SDK	2026-12-20T19:59:02.3341003Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3341772Z (b) not edit the Google TV API Content in a manner that renders the Google TV API Content inaccurate of alters its inherent meaning (provided that displaying excerpts will not violate the foregoing); or
+build	Setup Android SDK	2026-12-20T19:59:02.3342570Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3342919Z (c) not create any commercial audience measurement tool or service using the Google TV API Content
+build	Setup Android SDK	2026-12-20T19:59:02.3343362Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3343578Z 9. Terminating this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3343849Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3344420Z 9.1 This License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Setup Android SDK	2026-12-20T19:59:02.3344868Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3345352Z 9.2 If you want to terminate this License Agreement, you may do so by ceasing your use of the Google TV Add-on and any relevant developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3345872Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3346148Z 9.3 Google may at any time, terminate this License Agreement with you if:
+build	Setup Android SDK	2026-12-20T19:59:02.3346493Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3346757Z (A) you have breached any provision of this License Agreement; or
+build	Setup Android SDK	2026-12-20T19:59:02.3347080Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3347299Z (B) Google is required to do so by law; or
+build	Setup Android SDK	2026-12-20T19:59:02.3347578Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3348564Z (C) the partner with whom Google offered certain parts of Google TV Add-on (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the Google TV Add-on to you; or
+build	Setup Android SDK	2026-12-20T19:59:02.3349551Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3350886Z (D) Google decides to no longer providing the Google TV Add-on or certain parts of the Google TV Add-on to users in the country in which you are resident or from which you use the service, or the provision of the Google TV Add-on or certain Google TV Add-on services to you by Google is, in Google's sole discretion, no longer commercially viable.
+build	Setup Android SDK	2026-12-20T19:59:02.3352343Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3353652Z 9.4 When this License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst this License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+build	Setup Android SDK	2026-12-20T19:59:02.3354790Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3354876Z 10. DISCLAIMER OF WARRANTIES
+build	Setup Android SDK	2026-12-20T19:59:02.3355002Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3355452Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE GOOGLE TV ADD-ON IS AT YOUR SOLE RISK AND THAT THE GOOGLE TV ADD-ON IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Setup Android SDK	2026-12-20T19:59:02.3356135Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3356780Z 10.2 YOUR USE OF THE GOOGLE TV ADD-ON AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE GOOGLE TV ADD-ON IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3357494Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3358354Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+build	Setup Android SDK	2026-12-20T19:59:02.3359031Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3359118Z 11. LIMITATION OF LIABILITY
+build	Setup Android SDK	2026-12-20T19:59:02.3359250Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3360285Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Setup Android SDK	2026-12-20T19:59:02.3361361Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3361432Z 12. Indemnification
+build	Setup Android SDK	2026-12-20T19:59:02.3361539Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3363295Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the Google TV Add-on, (b) any application you develop on the Google TV Add-on that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3365308Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3365394Z 13. Changes to the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3365546Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3365787Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the Google TV Add-on.
+build	Setup Android SDK	2026-12-20T19:59:02.3366085Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3366166Z 14. General Legal Terms
+build	Setup Android SDK	2026-12-20T19:59:02.3366279Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3367044Z 14.1 This License Agreement constitute the whole legal agreement between you and Google and govern your use of the Google TV Add-on (excluding any services which Google may provide to you under a separate written agreement), and completely replace any prior agreements between you and Google in relation to the Google TV Add-on.
+build	Setup Android SDK	2026-12-20T19:59:02.3368004Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3368778Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in this License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3369580Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3370395Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of this License Agreement is invalid, then that provision will be removed from this License Agreement without affecting the rest of this License Agreement. The remaining provisions of this License Agreement will continue to be valid and enforceable.
+build	Setup Android SDK	2026-12-20T19:59:02.3371249Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3372743Z 14.4 You acknowledge and agree that Google’s API data licensors and each member of the group of companies of which Google is the parent shall be third party beneficiaries to this License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of this License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3376215Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3377365Z 14.5 EXPORT RESTRICTIONS. THE GOOGLE TV ADD-ON IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE GOOGLE TV ADD-ON. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3379011Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3379915Z 14.6 The rights granted in this License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under this License Agreement without the prior written approval of the other party.
+build	Setup Android SDK	2026-12-20T19:59:02.3380788Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3382119Z 14.7 This License Agreement, and your relationship with Google under this License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from this License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Setup Android SDK	2026-12-20T19:59:02.3383486Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3383490Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3383562Z August 15, 2011
+build	Setup Android SDK	2026-12-20T19:59:02.3383746Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3383971Z Accept? (y/N): 
+build	Setup Android SDK	2026-12-20T19:59:02.3384166Z 2/7: License android-googlexr-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3384391Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3385265Z To get started with the Android XR Emulator System Image SDK, you must agree to the following terms and conditions. As described below, please note that this is a preview, emulated version of the Android XR OS, subject to change, that you use at your own risk.
+build	Setup Android SDK	2026-12-20T19:59:02.3385912Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3386052Z This is the Android XR Emulator System Image SDK License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3386250Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3386323Z 1. Introduction
+build	Setup Android SDK	2026-12-20T19:59:02.3386418Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3387465Z 1.1 The Android Android XR Emulator System Image SDK (referred to in the License Agreement as the "SDK" and specifically including the Android system files,, packaged APIs, library files (if and when they are made available), and Google applications and APIs add-ons) is licensed to you subject to the terms of the License Agreement. The License Agreement forms a legally binding contract between you and Google in relation to your use of the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3388744Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3389259Z 1.2 "Android" means the Android software stack for devices, as made available under the Android Open Source Project, which is located at the following URL: https://source.android.com/, as updated from time to time.
+build	Setup Android SDK	2026-12-20T19:59:02.3389818Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3390301Z 1.3 "Google" means Google LLC, organized under the laws of the State of Delaware, USA, and operating under the laws of the USA with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.
+build	Setup Android SDK	2026-12-20T19:59:02.3390834Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3390926Z 2. Accepting this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3391062Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3391366Z 2.1 In order to use the SDK, you must first agree to the License Agreement. You may not use the SDK if you do not accept the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3391732Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3391943Z 2.2 By clicking to accept and/or using this SDK, you hereby agree to the terms of the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3392226Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3392786Z 2.3 You may not use the SDK and may not accept the License Agreement if you are a person barred from receiving the SDK under the laws of the United States or other countries, including the country in which you are resident or from which you use the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3393526Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3394373Z 2.4 If you are agreeing to be bound by the License Agreement on behalf of your employer or other entity, you represent and warrant that you have full legal authority to bind your employer or such entity to the License Agreement. If you do not have the requisite authority, you may not accept the License Agreement or use the SDK on behalf of your employer or other entity.
+build	Setup Android SDK	2026-12-20T19:59:02.3395267Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3395344Z 3. SDK License from Google
+build	Setup Android SDK	2026-12-20T19:59:02.3395471Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3396005Z 3.1 Subject to the terms of the License Agreement, Google grants you a limited, worldwide, royalty-free, non-assignable, non-exclusive, and non-sublicensable license to use the SDK solely to develop applications for Android XR.
+build	Setup Android SDK	2026-12-20T19:59:02.3396598Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3397106Z 3.2 You may not use this SDK to develop applications for other platforms or to develop another SDK. You are of course free to develop applications for other platforms provided that this SDK is not used for that purpose.
+build	Setup Android SDK	2026-12-20T19:59:02.3397652Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3398730Z 3.3 You agree that Google or third parties own all legal right, title and interest in and to the SDK, including any Intellectual Property Rights that subsist in the SDK. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3399729Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3401068Z 3.4 You may not use the SDK for any purpose not expressly permitted by the License Agreement. Except to the extent required by applicable third party licenses, you may not (a) copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the SDK or any part of the SDK; or (b) load any part of the SDK onto a mobile handset or any other hardware device except a personal computer, combine any part of the SDK with other software, or distribute any software or device incorporating a part of the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3402668Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3403650Z 3.5 Use, reproduction and distribution of components of the SDK licensed under an open source software license are governed solely by the terms of that open source software license and not the License Agreement. You agree to remain a licensee in good standing in regard to such open source software licenses under all the rights granted and to refrain from any actions that may terminate, suspend, or breach such rights.
+build	Setup Android SDK	2026-12-20T19:59:02.3404676Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3405642Z 3.6 You agree that the form and nature of the SDK that Google provides may change without prior notice to you and that future versions of the SDK may be incompatible with applications developed on previous versions of the SDK. You agree that Google may stop (permanently or temporarily) providing the SDK (or any features within the SDK) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3406666Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3407051Z 3.7 Nothing in the License Agreement gives you a right to use any of Google's trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Setup Android SDK	2026-12-20T19:59:02.3407490Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3408027Z 3.8 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3408520Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3408595Z 4. Use of the SDK by You
+build	Setup Android SDK	2026-12-20T19:59:02.3408719Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3409321Z 4.1 Google agrees that it obtains no right, title or interest from you (or your licensors) under the License Agreement in or to any software applications that you develop using the SDK, including any intellectual property rights that subsist in those applications.
+build	Setup Android SDK	2026-12-20T19:59:02.3410141Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3410963Z 4.2 You agree to use the SDK and write applications only for purposes that are permitted by (a) the License Agreement and (b) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Setup Android SDK	2026-12-20T19:59:02.3411829Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3413683Z 4.3 You agree that if you use the SDK to develop applications for general public users, you will protect the privacy and legal rights of those users. If the users provide you with user names, passwords, or other login information or personal information, you must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If the user provides your application with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3415579Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3416410Z 4.4 You agree that you will not engage in any activity with the SDK, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of any third party including, but not limited to, Google or any mobile communications carrier.
+build	Setup Android SDK	2026-12-20T19:59:02.3417286Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3418221Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through Android and/or applications for Android, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Setup Android SDK	2026-12-20T19:59:02.3419291Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3420203Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under the License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Setup Android SDK	2026-12-20T19:59:02.3421161Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3421844Z 4.7 The SDK is in development, and your testing and feedback are an important part of the development process. By using the SDK, you acknowledge that implementation of some features are still under development and that you should not rely on the SDK having the full functionality of a stable release.
+build	Setup Android SDK	2026-12-20T19:59:02.3422581Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3422660Z 5. Your Developer Credentials
+build	Setup Android SDK	2026-12-20T19:59:02.3422796Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3423449Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3424163Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3424243Z 6. Privacy and Information
+build	Setup Android SDK	2026-12-20T19:59:02.3424362Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3425485Z 6.1 In order to continually innovate and improve the SDK, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the SDK are being used and how they are being used. Before any of this information is collected, the SDK will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Setup Android SDK	2026-12-20T19:59:02.3426645Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3427240Z 6.2 The data collected is examined in the aggregate to improve the SDK and is maintained in accordance with Google's Privacy Policy, which is located at the following URL: https://policies.google.com/privacy
+build	Setup Android SDK	2026-12-20T19:59:02.3427775Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3428200Z 6.3 Anonymized and aggregated sets of the data may be shared with Google partners to improve the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3428490Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3428577Z 7. Third Party Applications
+build	Setup Android SDK	2026-12-20T19:59:02.3428698Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3430086Z 7.1 If you use the SDK to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Setup Android SDK	2026-12-20T19:59:02.3431510Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3432645Z 7.2 You should be aware that the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Setup Android SDK	2026-12-20T19:59:02.3433825Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3434447Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party. In that case, the License Agreement does not affect your legal relationship with these third parties.
+build	Setup Android SDK	2026-12-20T19:59:02.3435243Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3435319Z 8. Using Android APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3435438Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3435507Z 8.1 Google Data APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3435618Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3436757Z 8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+build	Setup Android SDK	2026-12-20T19:59:02.3438083Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3440147Z 8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so. If you use the Android Recognition Service API, documented at the following URL: https://developer.android.com/reference/android/speech/RecognitionService, as updated from time to time, you acknowledge that the use of the API is subject to the Data Processing Addendum for Products where Google is a Data Processor, which is located at the following URL: https://privacy.google.com/businesses/gdprprocessorterms/, as updated from time to time. By clicking to accept, you hereby agree to the terms of the Data Processing Addendum for Products where Google is a Data Processor.
+build	Setup Android SDK	2026-12-20T19:59:02.3442333Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3442462Z 9. Terminating this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3442673Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3442933Z 9.1 The License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Setup Android SDK	2026-12-20T19:59:02.3443234Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3443529Z 9.2 If you want to terminate the License Agreement, you may do so by ceasing your use of the SDK and any relevant developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3444016Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3445522Z 9.3 Google may at any time, terminate the License Agreement with you if: (A) you have breached any provision of the License Agreement; or (B) Google is required to do so by law; or (C) the partner with whom Google offered certain parts of SDK (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the SDK to you; or (D) Google decides to no longer provide the SDK or certain parts of the SDK to users in the country in which you are resident or from which you use the service, or the provision of the SDK or certain SDK services to you by Google is, in Google's sole discretion, no longer commercially viable.
+build	Setup Android SDK	2026-12-20T19:59:02.3447070Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3448454Z 9.4 When the License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst the License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+build	Setup Android SDK	2026-12-20T19:59:02.3449551Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3449631Z 10. DISCLAIMER OF WARRANTIES
+build	Setup Android SDK	2026-12-20T19:59:02.3449763Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3450145Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE SDK IS AT YOUR SOLE RISK AND THAT THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Setup Android SDK	2026-12-20T19:59:02.3450596Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3451191Z 10.2 YOUR USE OF THE SDK AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SDK IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3451832Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3452431Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+build	Setup Android SDK	2026-12-20T19:59:02.3453211Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3453285Z 11. LIMITATION OF LIABILITY
+build	Setup Android SDK	2026-12-20T19:59:02.3453409Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3454437Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Setup Android SDK	2026-12-20T19:59:02.3455497Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3455573Z 12. Indemnification
+build	Setup Android SDK	2026-12-20T19:59:02.3455673Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3457362Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the SDK, (b) any application you develop on the SDK that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3461282Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3468184Z 13. Changes to the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3468476Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3469441Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the SDK. When these changes are made, Google will make a new version of the License Agreement available on the website where the SDK is made available.
+build	Setup Android SDK	2026-12-20T19:59:02.3470503Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3470619Z 14. General Legal Terms
+build	Setup Android SDK	2026-12-20T19:59:02.3471021Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3472264Z 14.1 The License Agreement constitutes the whole legal agreement between you and Google and governs your use of the SDK (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3473665Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3474975Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in the License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3476364Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3477789Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of the License Agreement is invalid, then that provision will be removed from the License Agreement without affecting the rest of the License Agreement. The remaining provisions of the License Agreement will continue to be valid and enforceable.
+build	Setup Android SDK	2026-12-20T19:59:02.3479500Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3481349Z 14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to the License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of the License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3483289Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3484387Z 14.5 EXPORT RESTRICTIONS. THE SDK IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE SDK. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3485792Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3487223Z 14.6 The rights granted in the License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under the License Agreement without the prior written approval of the other party.
+build	Setup Android SDK	2026-12-20T19:59:02.3488924Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3491278Z 14.7 The License Agreement, and your relationship with Google under the License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from the License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Setup Android SDK	2026-12-20T19:59:02.3493828Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3494157Z Accept? (y/N): 
+build	Setup Android SDK	2026-12-20T19:59:02.3494444Z 3/7: License android-sdk-arm-dbt-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3494793Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3495128Z Terms and Conditions
+build	Setup Android SDK	2026-12-20T19:59:02.3495295Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3495500Z This is the Android Software Development Kit License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3495818Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3495923Z 1. Introduction
+build	Setup Android SDK	2026-12-20T19:59:02.3496065Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3497554Z 1.1 The Android Software Development Kit (referred to in the License Agreement as the "SDK" and specifically including the Android system files, packaged APIs, and Google APIs add-ons) is licensed to you subject to the terms of the License Agreement. The License Agreement forms a legally binding contract between you and Google in relation to your use of the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3499265Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3500109Z 1.2 "Android" means the Android software stack for devices, as made available under the Android Open Source Project, which is located at the following URL: http://source.android.com/, as updated from time to time.
+build	Setup Android SDK	2026-12-20T19:59:02.3501306Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3502754Z 1.3 A "compatible implementation" means any Android device that (i) complies with the Android Compatibility Definition document, which can be found at the Android compatibility website (http://source.android.com/compatibility) and which may be updated from time to time; and (ii) successfully passes the Android Compatibility Test Suite (CTS).
+build	Setup Android SDK	2026-12-20T19:59:02.3504315Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3504928Z 1.4 "Google" means Google Inc., a Delaware corporation with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States.
+build	Setup Android SDK	2026-12-20T19:59:02.3505653Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3505658Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3505783Z 2. Accepting the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3506007Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3506510Z 2.1 In order to use the SDK, you must first agree to the License Agreement. You may not use the SDK if you do not accept the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3507159Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3507435Z 2.2 By clicking to accept, you hereby agree to the terms of the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3507826Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3508946Z 2.3 You may not use the SDK and may not accept the License Agreement if you are a person barred from receiving the SDK under the laws of the United States or other countries, including the country in which you are resident or from which you use the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3510048Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3511542Z 2.4 If you are agreeing to be bound by the License Agreement on behalf of your employer or other entity, you represent and warrant that you have full legal authority to bind your employer or such entity to the License Agreement. If you do not have the requisite authority, you may not accept the License Agreement or use the SDK on behalf of your employer or other entity.
+build	Setup Android SDK	2026-12-20T19:59:02.3513131Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3513290Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3513403Z 3. SDK License from Google
+build	Setup Android SDK	2026-12-20T19:59:02.3513605Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3514672Z 3.1 Subject to the terms of the License Agreement, Google grants you a limited, worldwide, royalty-free, non-assignable, non-exclusive, and non-sublicensable license to use the SDK solely to develop applications for compatible implementations of Android.
+build	Setup Android SDK	2026-12-20T19:59:02.3515833Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3517214Z 3.2 You may not use this SDK to develop applications for other platforms (including non-compatible implementations of Android) or to develop another SDK. You are of course free to develop applications for other platforms, including non-compatible implementations of Android, provided that this SDK is not used for that purpose.
+build	Setup Android SDK	2026-12-20T19:59:02.3518803Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3520395Z 3.3 You agree that Google or third parties own all legal right, title and interest in and to the SDK, including any Intellectual Property Rights that subsist in the SDK. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3522103Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3523493Z 3.4 You may not use the SDK for any purpose not expressly permitted by the License Agreement. Except to the extent required by applicable third party licenses, you may not copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the SDK or any part of the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3524980Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3525813Z 3.5 Use, reproduction and distribution of components of the SDK licensed under an open source software license are governed solely by the terms of that open source software license and not the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3526761Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3528586Z 3.6 You agree that the form and nature of the SDK that Google provides may change without prior notice to you and that future versions of the SDK may be incompatible with applications developed on previous versions of the SDK. You agree that Google may stop (permanently or temporarily) providing the SDK (or any features within the SDK) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3530632Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3531307Z 3.7 Nothing in the License Agreement gives you a right to use any of Google's trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Setup Android SDK	2026-12-20T19:59:02.3532088Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3532815Z 3.8 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3533662Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3533667Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3533773Z 4. Use of the SDK by You
+build	Setup Android SDK	2026-12-20T19:59:02.3533959Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3535022Z 4.1 Google agrees that it obtains no right, title or interest from you (or your licensors) under the License Agreement in or to any software applications that you develop using the SDK, including any intellectual property rights that subsist in those applications.
+build	Setup Android SDK	2026-12-20T19:59:02.3536228Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3537693Z 4.2 You agree to use the SDK and write applications only for purposes that are permitted by (a) the License Agreement and (b) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Setup Android SDK	2026-12-20T19:59:02.3539412Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3542732Z 4.3 You agree that if you use the SDK to develop applications for general public users, you will protect the privacy and legal rights of those users. If the users provide you with user names, passwords, or other login information or personal information, you must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If the user provides your application with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3546331Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3547804Z 4.4 You agree that you will not engage in any activity with the SDK, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of any third party including, but not limited to, Google or any mobile communications carrier.
+build	Setup Android SDK	2026-12-20T19:59:02.3549564Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3550969Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through Android and/or applications for Android, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Setup Android SDK	2026-12-20T19:59:02.3552496Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3554092Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under the License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Setup Android SDK	2026-12-20T19:59:02.3555787Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3557826Z 4.7 This software enables the execution of intellectual property owned by Arm Limited. You agree that your use of the software, that allows execution of ARM Instruction Set Architecture (“ISA”) compliant executables for application development and debug only on x86 desktop, laptop, customer on-premise servers, and customer-procured cloud-based environments.
+build	Setup Android SDK	2026-12-20T19:59:02.3559776Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3559901Z 5. Your Developer Credentials
+build	Setup Android SDK	2026-12-20T19:59:02.3560103Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3561279Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3562567Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3562677Z 6. Privacy and Information
+build	Setup Android SDK	2026-12-20T19:59:02.3562868Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3564854Z 6.1 In order to continually innovate and improve the SDK, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the SDK are being used and how they are being used. Before any of this information is collected, the SDK will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Setup Android SDK	2026-12-20T19:59:02.3566967Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3567470Z 6.2 The data collected is examined in the aggregate to improve the SDK and is maintained in accordance with Google's Privacy Policy.
+build	Setup Android SDK	2026-12-20T19:59:02.3568232Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3568240Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3568354Z 7. Third Party Applications
+build	Setup Android SDK	2026-12-20T19:59:02.3568560Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3571025Z 7.1 If you use the SDK to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Setup Android SDK	2026-12-20T19:59:02.3573708Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3575678Z 7.2 You should be aware the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Setup Android SDK	2026-12-20T19:59:02.3577701Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3578887Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party. In that case, the License Agreement does not affect your legal relationship with these third parties.
+build	Setup Android SDK	2026-12-20T19:59:02.3580092Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3580100Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3580221Z 8. Using Android APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3580390Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3580496Z 8.1 Google Data APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3580652Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3582616Z 8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+build	Setup Android SDK	2026-12-20T19:59:02.3584703Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3588339Z 8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so. If you use the Android Recognition Service API, documented at the following URL: https://developer.android.com/reference/android/speech/RecognitionService, as updated from time to time, you acknowledge that the use of the API is subject to the Data Processing Addendum for Products where Google is a Data Processor, which is located at the following URL: https://privacy.google.com/businesses/gdprprocessorterms/, as updated from time to time. By clicking to accept, you hereby agree to the terms of the Data Processing Addendum for Products where Google is a Data Processor.
+build	Setup Android SDK	2026-12-20T19:59:02.3590577Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3590581Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3590669Z 9. Terminating the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3590842Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3591076Z 9.1 The License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Setup Android SDK	2026-12-20T19:59:02.3591389Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3591677Z 9.2 If you want to terminate the License Agreement, you may do so by ceasing your use of the SDK and any relevant developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3592029Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3593510Z 9.3 Google may at any time, terminate the License Agreement with you if: (A) you have breached any provision of the License Agreement; or (B) Google is required to do so by law; or (C) the partner with whom Google offered certain parts of SDK (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the SDK to you; or (D) Google decides to no longer provide the SDK or certain parts of the SDK to users in the country in which you are resident or from which you use the service, or the provision of the SDK or certain SDK services to you by Google is, in Google's sole discretion, no longer commercially viable.
+build	Setup Android SDK	2026-12-20T19:59:02.3594998Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3596027Z 9.4 When the License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst the License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+build	Setup Android SDK	2026-12-20T19:59:02.3597213Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3597217Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3597301Z 10. DISCLAIMER OF WARRANTIES
+build	Setup Android SDK	2026-12-20T19:59:02.3597428Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3597824Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE SDK IS AT YOUR SOLE RISK AND THAT THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Setup Android SDK	2026-12-20T19:59:02.3598479Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3599074Z 10.2 YOUR USE OF THE SDK AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SDK IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3599723Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3600322Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+build	Setup Android SDK	2026-12-20T19:59:02.3600989Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3600992Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3601075Z 11. LIMITATION OF LIABILITY
+build	Setup Android SDK	2026-12-20T19:59:02.3601204Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3602227Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Setup Android SDK	2026-12-20T19:59:02.3603291Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3603295Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3603368Z 12. Indemnification
+build	Setup Android SDK	2026-12-20T19:59:02.3603469Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3605157Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the SDK, (b) any application you develop on the SDK that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3606970Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3606974Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3607053Z 13. Changes to the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3607198Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3607742Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the SDK. When these changes are made, Google will make a new version of the License Agreement available on the website where the SDK is made available.
+build	Setup Android SDK	2026-12-20T19:59:02.3608603Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3608608Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3608688Z 14. General Legal Terms
+build	Setup Android SDK	2026-12-20T19:59:02.3608799Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3609569Z 14.1 The License Agreement constitutes the whole legal agreement between you and Google and governs your use of the SDK (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3610352Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3611077Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in the License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3611850Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3612650Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of the License Agreement is invalid, then that provision will be removed from the License Agreement without affecting the rest of the License Agreement. The remaining provisions of the License Agreement will continue to be valid and enforceable.
+build	Setup Android SDK	2026-12-20T19:59:02.3613629Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3614687Z 14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to the License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of the License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3615763Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3616375Z 14.5 EXPORT RESTRICTIONS. THE SDK IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE SDK. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3617047Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3618113Z 14.6 The rights granted in the License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under the License Agreement without the prior written approval of the other party.
+build	Setup Android SDK	2026-12-20T19:59:02.3618989Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3620308Z 14.7 The License Agreement, and your relationship with Google under the License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from the License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Setup Android SDK	2026-12-20T19:59:02.3621843Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3621849Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3621922Z January 16, 2019
+build	Setup Android SDK	2026-12-20T19:59:02.3622100Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3622313Z Accept? (y/N): 
+build	Setup Android SDK	2026-12-20T19:59:02.3622504Z 4/7: License android-sdk-preview-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3622731Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3623763Z To get started with the Android SDK Preview, you must agree to the following terms and conditions. As described below, please note that this is a preview version of the Android SDK, subject to change, that you use at your own risk. The Android SDK Preview is not a stable release, and may contain errors and defects that can result in serious damage to your computer systems, devices and data.
+build	Setup Android SDK	2026-12-20T19:59:02.3624726Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3624892Z This is the Android SDK Preview License Agreement (the "License Agreement").
+build	Setup Android SDK	2026-12-20T19:59:02.3625124Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3625200Z 1. Introduction
+build	Setup Android SDK	2026-12-20T19:59:02.3625297Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3626559Z 1.1 The Android SDK Preview (referred to in the License Agreement as the “Preview” and specifically including the Android system files, packaged APIs, and Preview library files, if and when they are made available) is licensed to you subject to the terms of the License Agreement. The License Agreement forms a legally binding contract between you and Google in relation to your use of the Preview.
+build	Setup Android SDK	2026-12-20T19:59:02.3627547Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3628225Z 1.2 "Android" means the Android software stack for devices, as made available under the Android Open Source Project, which is located at the following URL: http://source.android.com/, as updated from time to time.
+build	Setup Android SDK	2026-12-20T19:59:02.3628776Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3629136Z 1.3 "Google" means Google Inc., a Delaware corporation with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States.
+build	Setup Android SDK	2026-12-20T19:59:02.3629701Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3629798Z 2. Accepting the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3629934Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3630261Z 2.1 In order to use the Preview, you must first agree to the License Agreement. You may not use the Preview if you do not accept the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3630644Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3630862Z 2.2 By clicking to accept and/or using the Preview, you hereby agree to the terms of the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3631155Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3631740Z 2.3 You may not use the Preview and may not accept the License Agreement if you are a person barred from receiving the Preview under the laws of the United States or other countries including the country in which you are resident or from which you use the Preview.
+build	Setup Android SDK	2026-12-20T19:59:02.3632436Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3633483Z 2.4 If you will use the Preview internally within your company or organization you agree to be bound by the License Agreement on behalf of your employer or other entity, and you represent and warrant that you have full legal authority to bind your employer or such entity to the License Agreement. If you do not have the requisite authority, you may not accept the License Agreement or use the Preview on behalf of your employer or other entity.
+build	Setup Android SDK	2026-12-20T19:59:02.3634580Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3634661Z 3. Preview License from Google
+build	Setup Android SDK	2026-12-20T19:59:02.3634796Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3635526Z 3.1 Subject to the terms of the License Agreement, Google grants you a royalty-free, non-assignable, non-exclusive, non-sublicensable, limited, revocable license to use the Preview, personally or internally within your company or organization, solely to develop applications to run on the Android platform.
+build	Setup Android SDK	2026-12-20T19:59:02.3636309Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3637254Z 3.2 You agree that Google or third parties owns all legal right, title and interest in and to the Preview, including any Intellectual Property Rights that subsist in the Preview. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3638645Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3640068Z 3.3 You may not use the Preview for any purpose not expressly permitted by the License Agreement. Except to the extent required by applicable third party licenses, you may not: (a) copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the Preview or any part of the Preview; or (b) load any part of the Preview onto a mobile handset or any other hardware device except a personal computer, combine any part of the Preview with other software, or distribute any software or device incorporating a part of the Preview.
+build	Setup Android SDK	2026-12-20T19:59:02.3641544Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3642136Z 3.4 You agree that you will not take any actions that may cause or result in the fragmentation of Android, including but not limited to distributing, participating in the creation of, or promoting in any way a software development kit derived from the Preview.
+build	Setup Android SDK	2026-12-20T19:59:02.3642789Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3643786Z 3.5 Use, reproduction and distribution of components of the Preview licensed under an open source software license are governed solely by the terms of that open source software license and not the License Agreement. You agree to remain a licensee in good standing in regard to such open source software licenses under all the rights granted and to refrain from any actions that may terminate, suspend, or breach such rights.
+build	Setup Android SDK	2026-12-20T19:59:02.3644830Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3645894Z 3.6 You agree that the form and nature of the Preview that Google provides may change without prior notice to you and that future versions of the Preview may be incompatible with applications developed on previous versions of the Preview. You agree that Google may stop (permanently or temporarily) providing the Preview (or any features within the Preview) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3647140Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3647541Z 3.7 Nothing in the License Agreement gives you a right to use any of Google's trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Setup Android SDK	2026-12-20T19:59:02.3648123Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3648552Z 3.8 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the Preview.
+build	Setup Android SDK	2026-12-20T19:59:02.3649050Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3649129Z 4. Use of the Preview by You
+build	Setup Android SDK	2026-12-20T19:59:02.3649263Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3649993Z 4.1 Google agrees that nothing in the License Agreement gives Google any right, title or interest from you (or your licensors) under the License Agreement in or to any software applications that you develop using the Preview, including any intellectual property rights that subsist in those applications.
+build	Setup Android SDK	2026-12-20T19:59:02.3650770Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3651688Z 4.2 You agree to use the Preview and write applications only for purposes that are permitted by (a) the License Agreement, and (b) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Setup Android SDK	2026-12-20T19:59:02.3652993Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3655545Z 4.3 You agree that if you use the Preview to develop applications, you will protect the privacy and legal rights of users. If users provide you with user names, passwords, or other login information or personal information, you must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If users provide you with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, each user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3658401Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3659455Z 4.4 You agree that you will not engage in any activity with the Preview, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of Google or any third party.
+build	Setup Android SDK	2026-12-20T19:59:02.3660633Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3661964Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through Android and/or applications for Android, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Setup Android SDK	2026-12-20T19:59:02.3663388Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3664973Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under the License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Setup Android SDK	2026-12-20T19:59:02.3666673Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3668800Z 4.7 The Preview is in development, and your testing and feedback are an important part of the development process. By using the Preview, you acknowledge that implementation of some features are still under development and that you should not rely on the Preview having the full functionality of a stable release. You agree not to publicly distribute or ship any application using this Preview as this Preview will no longer be supported after the official Android SDK is released.
+build	Setup Android SDK	2026-12-20T19:59:02.3670820Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3670943Z 5. Your Developer Credentials
+build	Setup Android SDK	2026-12-20T19:59:02.3671321Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3673102Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3674310Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3674425Z 6. Privacy and Information
+build	Setup Android SDK	2026-12-20T19:59:02.3674606Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3676774Z 6.1 In order to continually innovate and improve the Preview, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the Preview are being used and how they are being used. Before any of this information is collected, the Preview will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Setup Android SDK	2026-12-20T19:59:02.3679146Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3679843Z 6.2 The data collected is examined in the aggregate to improve the Preview and is maintained in accordance with Google's Privacy Policy located at http://www.google.com/policies/privacy/.
+build	Setup Android SDK	2026-12-20T19:59:02.3680621Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3680737Z 7. Third Party Applications
+build	Setup Android SDK	2026-12-20T19:59:02.3680917Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3683218Z 7.1 If you use the Preview to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Setup Android SDK	2026-12-20T19:59:02.3685622Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3687525Z 7.2 You should be aware the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Setup Android SDK	2026-12-20T19:59:02.3689760Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3690379Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party.
+build	Setup Android SDK	2026-12-20T19:59:02.3691120Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3691218Z 8. Using Google APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3691387Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3691514Z 8.1 Google APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3691668Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3693327Z 8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+build	Setup Android SDK	2026-12-20T19:59:02.3694533Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3695103Z 8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3695729Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3695812Z 9. Terminating the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3695958Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3696192Z 9.1 the License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Setup Android SDK	2026-12-20T19:59:02.3696499Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3696938Z 9.2 If you want to terminate the License Agreement, you may do so by ceasing your use of the Preview and any relevant developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3697304Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3697528Z 9.3 Google may at any time, terminate the License Agreement, with or without cause, upon notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3697808Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3698759Z 9.4 The License Agreement will automatically terminate without notice or other action upon the earlier of: (A) when Google ceases to provide the Preview or certain parts of the Preview to users in the country in which you are resident or from which you use the service; and (B) Google issues a final release version of the Android SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3699580Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3700126Z 9.5 When the License Agreement is terminated, the license granted to you in the License Agreement will terminate, you will immediately cease all use of the Preview, and the provisions of paragraphs 10, 11, 12 and 14 shall survive indefinitely.
+build	Setup Android SDK	2026-12-20T19:59:02.3700740Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3700814Z 10. DISCLAIMERS
+build	Setup Android SDK	2026-12-20T19:59:02.3700915Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3701335Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE PREVIEW IS AT YOUR SOLE RISK AND THAT THE PREVIEW IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Setup Android SDK	2026-12-20T19:59:02.3701811Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3703118Z 10.2 YOUR USE OF THE PREVIEW AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE PREVIEW IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE. WITHOUT LIMITING THE FOREGOING, YOU UNDERSTAND THAT THE PREVIEW IS NOT A STABLE RELEASE AND MAY CONTAIN ERRORS, DEFECTS AND SECURITY VULNERABILITIES THAT CAN RESULT IN SIGNIFICANT DAMAGE, INCLUDING THE COMPLETE, IRRECOVERABLE LOSS OF USE OF YOUR COMPUTER SYSTEM OR OTHER DEVICE.
+build	Setup Android SDK	2026-12-20T19:59:02.3704476Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3705071Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+build	Setup Android SDK	2026-12-20T19:59:02.3705837Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3705922Z 11. LIMITATION OF LIABILITY
+build	Setup Android SDK	2026-12-20T19:59:02.3706043Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3707081Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Setup Android SDK	2026-12-20T19:59:02.3708299Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3708371Z 12. Indemnification
+build	Setup Android SDK	2026-12-20T19:59:02.3708481Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3710777Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys’ fees) arising out of or accruing from (a) your use of the Preview, (b) any application you develop on the Preview that infringes any Intellectual Property Rights of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you of the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3713530Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3713656Z 13. Changes to the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3713902Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3714899Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the Preview. When these changes are made, Google will make a new version of the License Agreement available on the website where the Preview is made available.
+build	Setup Android SDK	2026-12-20T19:59:02.3715782Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3716054Z 14. General Legal Terms
+build	Setup Android SDK	2026-12-20T19:59:02.3716170Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3716922Z 14.1 the License Agreement constitutes the whole legal agreement between you and Google and governs your use of the Preview (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the Preview.
+build	Setup Android SDK	2026-12-20T19:59:02.3717715Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3718608Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in the License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3719401Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3720202Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of the License Agreement is invalid, then that provision will be removed from the License Agreement without affecting the rest of the License Agreement. The remaining provisions of the License Agreement will continue to be valid and enforceable.
+build	Setup Android SDK	2026-12-20T19:59:02.3721080Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3722133Z 14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to the License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of the License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3723218Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3723854Z 14.5 EXPORT RESTRICTIONS. THE PREVIEW IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE PREVIEW. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3724556Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3725404Z 14.6 The License Agreement may not be assigned or transferred by you without the prior written approval of Google, and any attempted assignment without such approval will be void. You shall not delegate your responsibilities or obligations under the License Agreement without the prior written approval of Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3726331Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3727694Z 14.7 The License Agreement, and your relationship with Google under the License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from the License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Setup Android SDK	2026-12-20T19:59:02.3729328Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3729412Z June 2014.
+build	Setup Android SDK	2026-12-20T19:59:02.3729584Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3729801Z Accept? (y/N): 
+build	Setup Android SDK	2026-12-20T19:59:02.3729988Z 5/7: License google-gdk-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3730198Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3730471Z This is a Developer Preview of the GDK that is subject to change.
+build	Setup Android SDK	2026-12-20T19:59:02.3730680Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3730750Z Terms and Conditions
+build	Setup Android SDK	2026-12-20T19:59:02.3730859Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3730960Z This is the Glass Development Kit License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3731139Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3731207Z 1. Introduction
+build	Setup Android SDK	2026-12-20T19:59:02.3731310Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3732235Z 1.1 The Glass Development Kit (referred to in this License Agreement as the "GDK" and specifically including the Android system files, packaged APIs, and GDK library files, if and when they are made available) is licensed to you subject to the terms of this License Agreement. This License Agreement forms a legally binding contract between you and Google in relation to your use of the GDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3733323Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3733504Z 1.2 "Glass" means Glass devices and the Glass software stack for use on Glass devices.
+build	Setup Android SDK	2026-12-20T19:59:02.3733761Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3733764Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3734255Z 1.3 "Android" means the Android software stack for devices, as made available under the Android Open Source Project, which is located at the following URL: http://source.android.com/, as updated from time to time.
+build	Setup Android SDK	2026-12-20T19:59:02.3734797Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3735153Z 1.4 "Google" means Google Inc., a Delaware corporation with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States.
+build	Setup Android SDK	2026-12-20T19:59:02.3735564Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3735656Z 2. Accepting this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3735794Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3736103Z 2.1 In order to use the GDK, you must first agree to this License Agreement. You may not use the GDK if you do not accept this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3736471Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3736636Z 2.2 By clicking to accept, you hereby agree to the terms of this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3736878Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3737433Z 2.3 You may not use the GDK and may not accept the License Agreement if you are a person barred from receiving the GDK under the laws of the United States or other countries including the country in which you are resident or from which you use the GDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3738292Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3739144Z 2.4 If you are agreeing to be bound by this License Agreement on behalf of your employer or other entity, you represent and warrant that you have full legal authority to bind your employer or such entity to this License Agreement. If you do not have the requisite authority, you may not accept the License Agreement or use the GDK on behalf of your employer or other entity.
+build	Setup Android SDK	2026-12-20T19:59:02.3740041Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3740126Z 3. GDK License from Google
+build	Setup Android SDK	2026-12-20T19:59:02.3740256Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3740844Z 3.1 Subject to the terms of this License Agreement, Google grants you a limited, worldwide, royalty-free, non-assignable and non-exclusive license to use the GDK solely to develop applications to run on the Glass platform for Glass devices.
+build	Setup Android SDK	2026-12-20T19:59:02.3741641Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3742553Z 3.2 You agree that Google or third parties own all legal right, title and interest in and to the GDK, including any Intellectual Property Rights that subsist in the GDK. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3743522Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3745038Z 3.3 You may not use the GDK for any purpose not expressly permitted by this License Agreement. Except to the extent required by applicable third party licenses, you may not: (a) copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the GDK or any part of the GDK; or (b) load any part of the GDK onto a mobile handset or wearable computing device or any other hardware device except a Glass device personal computer, combine any part of the GDK with other software, or distribute any software or device incorporating a part of the GDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3746530Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3747103Z 3.4 You agree that you will not take any actions that may cause or result in the fragmentation of Glass, including but not limited to distributing, participating in the creation of, or promoting in any way a software development kit derived from the GDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3747738Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3748368Z 3.5 Use, reproduction and distribution of components of the GDK licensed under an open source software license are governed solely by the terms of that open source software license and not this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3748911Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3749900Z 3.6 You agree that the form and nature of the GDK that Google provides may change without prior notice to you and that future versions of the GDK may be incompatible with applications developed on previous versions of the GDK. You agree that Google may stop (permanently or temporarily) providing the GDK (or any features within the GDK) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3751034Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3751423Z 3.7 Nothing in this License Agreement gives you a right to use any of Google's trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Setup Android SDK	2026-12-20T19:59:02.3751878Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3752300Z 3.8 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the GDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3752776Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3752780Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3753637Z 3.9 Your use of any Android system files, packaged APIs, or other components of the GDK which are part of the Android Software Development Kit is subject to the terms of the Android Software Development Kit License Agreement located at http://developer.android.com/sdk/terms.html. These terms are hereby incorporated by reference into this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3754542Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3754616Z 4. Use of the GDK by You
+build	Setup Android SDK	2026-12-20T19:59:02.3754738Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3755343Z 4.1 Google agrees that it obtains no right, title or interest from you (or your licensors) under this License Agreement in or to any software applications that you develop using the GDK, including any intellectual property rights that subsist in those applications.
+build	Setup Android SDK	2026-12-20T19:59:02.3756013Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3757274Z 4.2 You agree to use the GDK and write applications only for purposes that are permitted by (a) this License Agreement, (b) the Glass Platform Developer Policies (located at https://developers.google.com/glass/policies, and hereby incorporated into this License Agreement by reference), and (c) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Setup Android SDK	2026-12-20T19:59:02.3758888Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3760754Z 4.3 You agree that if you use the GDK to develop applications for general public users, you will protect the privacy and legal rights of those users. If the users provide you with user names, passwords, or other login information or personal information, you must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If the user provides your application with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3762663Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3763407Z 4.4 You agree that you will not engage in any activity with the GDK, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of any third party including, but not limited to, Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3764209Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3764991Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through Glass and/or applications for Glass, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Setup Android SDK	2026-12-20T19:59:02.3765855Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3766776Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under this License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Setup Android SDK	2026-12-20T19:59:02.3767995Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3767999Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3768874Z 4.7 The GDK is in development, and your testing and feedback are an important part of the development process. By using the GDK, you acknowledge that implementation of some features are still under development and that you should not rely on the GDK, Glass devices, Glass system software, Google Mirror API, or Glass services having the full functionality of a stable release.
+build	Setup Android SDK	2026-12-20T19:59:02.3769807Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3769893Z 5. Your Developer Credentials
+build	Setup Android SDK	2026-12-20T19:59:02.3770019Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3770683Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3771403Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3771488Z 6. Privacy and Information
+build	Setup Android SDK	2026-12-20T19:59:02.3771613Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3771616Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3772738Z 6.1 In order to continually innovate and improve the GDK, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the GDK are being used and how they are being used. Before any of this information is collected, the GDK will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Setup Android SDK	2026-12-20T19:59:02.3773906Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3774198Z 6.2 The data collected is examined in the aggregate to improve the GDK and is maintained in accordance with Google's Privacy Policy.
+build	Setup Android SDK	2026-12-20T19:59:02.3774549Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3774635Z 7. Third Party Applications
+build	Setup Android SDK	2026-12-20T19:59:02.3774894Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3776298Z 7.1 If you use the GDK to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Setup Android SDK	2026-12-20T19:59:02.3777742Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3779097Z 7.2 You should be aware the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Setup Android SDK	2026-12-20T19:59:02.3780294Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3780918Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party. In that case, this License Agreement does not affect your legal relationship with these third parties.
+build	Setup Android SDK	2026-12-20T19:59:02.3781600Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3781668Z 8. Using Google APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3781782Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3781852Z 8.1 Google APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3781944Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3783092Z 8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+build	Setup Android SDK	2026-12-20T19:59:02.3784391Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3784956Z 8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3785584Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3785668Z 9. Terminating this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3785817Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3786057Z 9.1 This License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Setup Android SDK	2026-12-20T19:59:02.3786359Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3786672Z 9.2 If you want to terminate this License Agreement, you may do so by ceasing your use of the GDK and any relevant developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3787028Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3788680Z 9.3 Google may at any time, terminate this License Agreement with you if: (A) you have breached any provision of this License Agreement; or (B) Google is required to do so by law; or (C) the partner with whom Google offered certain parts of GDK (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the GDK to you; or (D) Google decides to no longer provide the GDK or certain parts of the GDK to users in the country in which you are resident or from which you use the service, or the provision of the GDK or certain GDK services to you by Google is, in Google's sole discretion, no longer commercially viable.
+build	Setup Android SDK	2026-12-20T19:59:02.3790207Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3791293Z 9.4 When this License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst this License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+build	Setup Android SDK	2026-12-20T19:59:02.3792489Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3792578Z 10. DISCLAIMER OF WARRANTIES
+build	Setup Android SDK	2026-12-20T19:59:02.3792708Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3793091Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE GDK IS AT YOUR SOLE RISK AND THAT THE GDK IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Setup Android SDK	2026-12-20T19:59:02.3793542Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3794127Z 10.2 YOUR USE OF THE GDK AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE GDK IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3794780Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3795387Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+build	Setup Android SDK	2026-12-20T19:59:02.3796048Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3796132Z 11. LIMITATION OF LIABILITY
+build	Setup Android SDK	2026-12-20T19:59:02.3796259Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3797288Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Setup Android SDK	2026-12-20T19:59:02.3798641Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3798721Z 12. Indemnification
+build	Setup Android SDK	2026-12-20T19:59:02.3798820Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3800522Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the GDK, (b) any application you develop on the GDK that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3802379Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3802462Z 13. Changes to the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3802612Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3803157Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the GDK. When these changes are made, Google will make a new version of the License Agreement available on the website where the GDK is made available.
+build	Setup Android SDK	2026-12-20T19:59:02.3803757Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3803837Z 14. General Legal Terms
+build	Setup Android SDK	2026-12-20T19:59:02.3803951Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3804671Z 14.1 This License Agreement constitutes the whole legal agreement between you and Google and governs your use of the GDK (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the GDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3805552Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3806279Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in this License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3807066Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3808012Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of this License Agreement is invalid, then that provision will be removed from this License Agreement without affecting the rest of this License Agreement. The remaining provisions of this License Agreement will continue to be valid and enforceable.
+build	Setup Android SDK	2026-12-20T19:59:02.3809653Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3811048Z 14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to this License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of this License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to this License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3812996Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3813673Z 14.5 EXPORT RESTRICTIONS. THE GDK IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE GDK. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3814369Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3815333Z 14.6 The rights granted in this License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under this License Agreement without the prior written approval of the other party.
+build	Setup Android SDK	2026-12-20T19:59:02.3816675Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3818200Z 14.7 This License Agreement, and your relationship with Google under this License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from this License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Setup Android SDK	2026-12-20T19:59:02.3819781Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3819857Z November 19, 2013
+build	Setup Android SDK	2026-12-20T19:59:02.3820042Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3820264Z Accept? (y/N): 
+build	Setup Android SDK	2026-12-20T19:59:02.3820449Z 6/7: License microxr-sysimage-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3820668Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3821372Z To get started with the microXR Emulator System Image SDK, you must agree to the following terms and conditions. As described below, please note that this is a preview, emulated version of microXR, subject to change, that you use at your own risk.
+build	Setup Android SDK	2026-12-20T19:59:02.3822000Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3822164Z This is the microXR Emulator System Image SDK License Agreement 1. Introduction
+build	Setup Android SDK	2026-12-20T19:59:02.3822406Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3823433Z 1.1 The microXR Emulator System Image SDK (referred to in the License Agreement as the "SDK" and specifically including the Android system files,, packaged APIs, library files (if and when they are made available), and Google applications and APIs add-ons) is licensed to you subject to the terms of the License Agreement. The License Agreement forms a legally binding contract between you and Google in relation to your use of the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3824602Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3825098Z 1.2 "Android" means the Android software stack for devices, as made available under the Android Open Source Project, which is located at the following URL: https://source.android.com/, as updated from time to time.
+build	Setup Android SDK	2026-12-20T19:59:02.3825750Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3826602Z 1.3 "Google" means Google LLC, organized under the laws of the State of Delaware, USA, and operating under the laws of the USA with principal place of business at 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA.
+build	Setup Android SDK	2026-12-20T19:59:02.3827216Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3827220Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3827312Z 2. Accepting this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3827451Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3827752Z 2.1 In order to use the SDK, you must first agree to the License Agreement. You may not use the SDK if you do not accept the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3828473Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3828693Z 2.2 By clicking to accept and/or using this SDK, you hereby agree to the terms of the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3828983Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3829540Z 2.3 You may not use the SDK and may not accept the License Agreement if you are a person barred from receiving the SDK under the laws of the United States or other countries, including the country in which you are resident or from which you use the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3830169Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3831139Z 2.4 If you are agreeing to be bound by the License Agreement on behalf of your employer or other entity, you represent and warrant that you have full legal authority to bind your employer or such entity to the License Agreement. If you do not have the requisite authority, you may not accept the License Agreement or use the SDK on behalf of your employer or other entity. 3. SDK License from Google
+build	Setup Android SDK	2026-12-20T19:59:02.3832096Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3832676Z 3.1 Subject to the terms of the License Agreement, Google grants you a limited, worldwide, royalty-free, non-assignable, non-exclusive, and non-sublicensable license to use the SDK solely to develop applications for microXR and/or Android XR.
+build	Setup Android SDK	2026-12-20T19:59:02.3833302Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3833790Z 3.2 You may not use this SDK to develop applications for other platforms or to develop another SDK. You are of course free to develop applications for other platforms provided that this SDK is not used for that purpose.
+build	Setup Android SDK	2026-12-20T19:59:02.3834347Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3835262Z 3.3 You agree that Google or third parties own all legal right, title and interest in and to the SDK, including any Intellectual Property Rights that subsist in the SDK. "Intellectual Property Rights" means any and all rights under patent law, copyright law, trade secret law, trademark law, and any and all other proprietary rights. Google reserves all rights not expressly granted to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3836328Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3837672Z 3.4 You may not use the SDK for any purpose not expressly permitted by the License Agreement. Except to the extent required by applicable third party licenses, you may not (a) copy (except for backup purposes), modify, adapt, redistribute, decompile, reverse engineer, disassemble, or create derivative works of the SDK or any part of the SDK; or (b) load any part of the SDK onto a mobile handset or any other hardware device except a personal computer, combine any part of the SDK with other software, or distribute any software or device incorporating a part of the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3839234Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3840225Z 3.5 Use, reproduction and distribution of components of the SDK licensed under an open source software license are governed solely by the terms of that open source software license and not the License Agreement. You agree to remain a licensee in good standing in regard to such open source software licenses under all the rights granted and to refrain from any actions that may terminate, suspend, or breach such rights.
+build	Setup Android SDK	2026-12-20T19:59:02.3841268Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3842247Z 3.6 You agree that the form and nature of the SDK that Google provides may change without prior notice to you and that future versions of the SDK may be incompatible with applications developed on previous versions of the SDK. You agree that Google may stop (permanently or temporarily) providing the SDK (or any features within the SDK) to you or to users generally at Google's sole discretion, without prior notice to you.
+build	Setup Android SDK	2026-12-20T19:59:02.3843318Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3843702Z 3.7 Nothing in the License Agreement gives you a right to use any of Google's trade names, trademarks, service marks, logos, domain names, or other distinctive brand features.
+build	Setup Android SDK	2026-12-20T19:59:02.3844154Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3844581Z 3.8 You agree that you will not remove, obscure, or alter any proprietary rights notices (including copyright and trademark notices) that may be affixed to or contained within the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3845078Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3845266Z 4. Use of the SDK by You
+build	Setup Android SDK	2026-12-20T19:59:02.3845385Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3846008Z 4.1 Google agrees that it obtains no right, title or interest from you (or your licensors) under the License Agreement in or to any software applications that you develop using the SDK, including any intellectual property rights that subsist in those applications.
+build	Setup Android SDK	2026-12-20T19:59:02.3846677Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3847497Z 4.2 You agree to use the SDK and write applications only for purposes that are permitted by (a) the License Agreement and (b) any applicable law, regulation or generally accepted practices or guidelines in the relevant jurisdictions (including any laws regarding the export of data or software to and from the United States or other relevant countries).
+build	Setup Android SDK	2026-12-20T19:59:02.3848552Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3850424Z 4.3 You agree that if you use the SDK to develop applications for general public users, you will protect the privacy and legal rights of those users. If the users provide you with user names, passwords, or other login information or personal information, you must make the users aware that the information will be available to your application, and you must provide legally adequate privacy notice and protection for those users. If your application stores personal or sensitive information provided by users, it must do so securely. If the user provides your application with Google Account information, your application may only use that information to access the user's Google Account when, and for the limited purposes for which, the user has given you permission to do so.
+build	Setup Android SDK	2026-12-20T19:59:02.3852942Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3854400Z 4.4 You agree that you will not engage in any activity with the SDK, including the development or distribution of an application, that interferes with, disrupts, damages, or accesses in an unauthorized manner the servers, networks, or other properties or services of any third party including, but not limited to, Google or any mobile communications carrier.
+build	Setup Android SDK	2026-12-20T19:59:02.3856225Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3857609Z 4.5 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any data, content, or resources that you create, transmit or display through Android and/or applications for Android, and for the consequences of your actions (including any loss or damage which Google may suffer) by doing so.
+build	Setup Android SDK	2026-12-20T19:59:02.3859254Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3860906Z 4.6 You agree that you are solely responsible for (and that Google has no responsibility to you or to any third party for) any breach of your obligations under the License Agreement, any applicable third party contract or Terms of Service, or any applicable law or regulation, and for the consequences (including any loss or damage which Google or any third party may suffer) of any such breach.
+build	Setup Android SDK	2026-12-20T19:59:02.3862565Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3863751Z 4.7 The SDK is in development, and your testing and feedback are an important part of the development process. By using the SDK, you acknowledge that implementation of some features are still under development and that you should not rely on the SDK having the full functionality of a stable release.
+build	Setup Android SDK	2026-12-20T19:59:02.3865056Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3865186Z 5. Your Developer Credentials
+build	Setup Android SDK	2026-12-20T19:59:02.3865389Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3866591Z 5.1 You agree that you are responsible for maintaining the confidentiality of any developer credentials that may be issued to you by Google or which you may choose yourself and that you will be solely responsible for all applications that are developed under your developer credentials. 6. Privacy and Information
+build	Setup Android SDK	2026-12-20T19:59:02.3867398Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3868767Z 6.1 In order to continually innovate and improve the SDK, Google may collect certain usage statistics from the software including but not limited to a unique identifier, associated IP address, version number of the software, and information on which tools and/or services in the SDK are being used and how they are being used. Before any of this information is collected, the SDK will notify you and seek your consent. If you withhold consent, the information will not be collected.
+build	Setup Android SDK	2026-12-20T19:59:02.3870147Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3870647Z 6.2 The data collected is examined in the aggregate to improve the SDK and is maintained in accordance with Google's Privacy Policy, which is located at the following URL: https://policies.google.com/privacy
+build	Setup Android SDK	2026-12-20T19:59:02.3871189Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3871474Z 6.3 Anonymized and aggregated sets of the data may be shared with Google partners to improve the SDK. 7. Third Party Applications
+build	Setup Android SDK	2026-12-20T19:59:02.3871830Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3873220Z 7.1 If you use the SDK to run applications developed by a third party or that access data, content or resources provided by a third party, you agree that Google is not responsible for those applications, data, content, or resources. You understand that all data, content or resources which you may access through such third party applications are the sole responsibility of the person from which they originated and that Google is not liable for any loss or damage that you may experience as a result of the use or access of any of those third party applications, data, content, or resources.
+build	Setup Android SDK	2026-12-20T19:59:02.3874642Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3875792Z 7.2 You should be aware that the data, content, and resources presented to you through such a third party application may be protected by intellectual property rights which are owned by the providers (or by other persons or companies on their behalf). You may not modify, rent, lease, loan, sell, distribute or create derivative works based on these data, content, or resources (either in whole or in part) unless you have been specifically given permission to do so by the relevant owners.
+build	Setup Android SDK	2026-12-20T19:59:02.3876997Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3877666Z 7.3 You acknowledge that your use of such third party applications, data, content, or resources may be subject to separate terms between you and the relevant third party. In that case, the License Agreement does not affect your legal relationship with these third parties. 8. Using Android APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3878717Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3878797Z 8.1 Google Data APIs
+build	Setup Android SDK	2026-12-20T19:59:02.3878903Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3880050Z 8.1.1 If you use any API to retrieve data from Google, you acknowledge that the data may be protected by intellectual property rights which are owned by Google or those parties that provide the data (or by other persons or companies on their behalf). Your use of any such API may be subject to additional Terms of Service. You may not modify, rent, lease, loan, sell, distribute or create derivative works based on this data (either in whole or in part) unless allowed by the relevant Terms of Service.
+build	Setup Android SDK	2026-12-20T19:59:02.3881259Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3883257Z 8.1.2 If you use any API to retrieve a user's data from Google, you acknowledge and agree that you shall retrieve data only with the user's explicit consent and only when, and for the limited purposes for which, the user has given you permission to do so. If you use the Android Recognition Service API, documented at the following URL: https://developer.android.com/reference/android/speech/RecognitionService, as updated from time to time, you acknowledge that the use of the API is subject to the Data Processing Addendum for Products where Google is a Data Processor, which is located at the following URL: https://privacy.google.com/businesses/gdprprocessorterms/, as updated from time to time. By clicking to accept, you hereby agree to the terms of the Data Processing Addendum for Products where Google is a Data Processor.
+build	Setup Android SDK	2026-12-20T19:59:02.3885287Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3885383Z 9. Terminating this License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3885536Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3885769Z 9.1 The License Agreement will continue to apply until terminated by either you or Google as set out below.
+build	Setup Android SDK	2026-12-20T19:59:02.3886078Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3886360Z 9.2 If you want to terminate the License Agreement, you may do so by ceasing your use of the SDK and any relevant developer credentials.
+build	Setup Android SDK	2026-12-20T19:59:02.3886832Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3888922Z 9.3 Google may at any time, terminate the License Agreement with you if: (A) you have breached any provision of the License Agreement; or (B) Google is required to do so by law; or (C) the partner with whom Google offered certain parts of SDK (such as APIs) to you has terminated its relationship with Google or ceased to offer certain parts of the SDK to you; or (D) Google decides to no longer provide the SDK or certain parts of the SDK to users in the country in which you are resident or from which you use the service, or the provision of the SDK or certain SDK services to you by Google is, in Google's sole discretion, no longer commercially viable.
+build	Setup Android SDK	2026-12-20T19:59:02.3890562Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3891603Z 9.4 When the License Agreement comes to an end, all of the legal rights, obligations and liabilities that you and Google have benefited from, been subject to (or which have accrued over time whilst the License Agreement has been in force) or which are expressed to continue indefinitely, shall be unaffected by this cessation, and the provisions of paragraph 14.7 shall continue to apply to such rights, obligations and liabilities indefinitely.
+build	Setup Android SDK	2026-12-20T19:59:02.3893341Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3893466Z 10. DISCLAIMER OF WARRANTIES
+build	Setup Android SDK	2026-12-20T19:59:02.3893648Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3894225Z 10.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT YOUR USE OF THE SDK IS AT YOUR SOLE RISK AND THAT THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY KIND FROM GOOGLE.
+build	Setup Android SDK	2026-12-20T19:59:02.3894978Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3896023Z 10.2 YOUR USE OF THE SDK AND ANY MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE SDK IS AT YOUR OWN DISCRETION AND RISK AND YOU ARE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM SUCH USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3897287Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3898245Z 10.3 GOOGLE FURTHER EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. 11. LIMITATION OF LIABILITY
+build	Setup Android SDK	2026-12-20T19:59:02.3899096Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3900512Z 11.1 YOU EXPRESSLY UNDERSTAND AND AGREE THAT GOOGLE, ITS SUBSIDIARIES AND AFFILIATES, AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU UNDER ANY THEORY OF LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES THAT MAY BE INCURRED BY YOU, INCLUDING ANY LOSS OF DATA, WHETHER OR NOT GOOGLE OR ITS REPRESENTATIVES HAVE BEEN ADVISED OF OR SHOULD HAVE BEEN AWARE OF THE POSSIBILITY OF ANY SUCH LOSSES ARISING.
+build	Setup Android SDK	2026-12-20T19:59:02.3902100Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3902203Z 12. Indemnification
+build	Setup Android SDK	2026-12-20T19:59:02.3902318Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3904017Z 12.1 To the maximum extent permitted by law, you agree to defend, indemnify and hold harmless Google, its affiliates and their respective directors, officers, employees and agents from and against any and all claims, actions, suits or proceedings, as well as any and all losses, liabilities, damages, costs and expenses (including reasonable attorneys fees) arising out of or accruing from (a) your use of the SDK, (b) any application you develop on the SDK that infringes any copyright, trademark, trade secret, trade dress, patent or other intellectual property right of any person or defames any person or violates their rights of publicity or privacy, and (c) any non-compliance by you with the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3905818Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3905959Z 13. Changes to the License Agreement
+build	Setup Android SDK	2026-12-20T19:59:02.3906190Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3907137Z 13.1 Google may make changes to the License Agreement as it distributes new versions of the SDK. When these changes are made, Google will make a new version of the License Agreement available on the website where the SDK is made available.
+build	Setup Android SDK	2026-12-20T19:59:02.3908289Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3908587Z 14. General Legal Terms
+build	Setup Android SDK	2026-12-20T19:59:02.3908771Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3910013Z 14.1 The License Agreement constitutes the whole legal agreement between you and Google and governs your use of the SDK (excluding any services which Google may provide to you under a separate written agreement), and completely replaces any prior agreements between you and Google in relation to the SDK.
+build	Setup Android SDK	2026-12-20T19:59:02.3911398Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3912692Z 14.2 You agree that if Google does not exercise or enforce any legal right or remedy which is contained in the License Agreement (or which Google has the benefit of under any applicable law), this will not be taken to be a formal waiver of Google's rights and that those rights or remedies will still be available to Google.
+build	Setup Android SDK	2026-12-20T19:59:02.3914180Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3915669Z 14.3 If any court of law, having the jurisdiction to decide on this matter, rules that any provision of the License Agreement is invalid, then that provision will be removed from the License Agreement without affecting the rest of the License Agreement. The remaining provisions of the License Agreement will continue to be valid and enforceable.
+build	Setup Android SDK	2026-12-20T19:59:02.3917222Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3919163Z 14.4 You acknowledge and agree that each member of the group of companies of which Google is the parent shall be third party beneficiaries to the License Agreement and that such other companies shall be entitled to directly enforce, and rely upon, any provision of the License Agreement that confers a benefit on (or rights in favor of) them. Other than this, no other person or company shall be third party beneficiaries to the License Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3921075Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3921904Z 14.5 EXPORT RESTRICTIONS. THE SDK IS SUBJECT TO UNITED STATES EXPORT LAWS AND REGULATIONS. YOU MUST COMPLY WITH ALL DOMESTIC AND INTERNATIONAL EXPORT LAWS AND REGULATIONS THAT APPLY TO THE SDK. THESE LAWS INCLUDE RESTRICTIONS ON DESTINATIONS, END USERS AND END USE.
+build	Setup Android SDK	2026-12-20T19:59:02.3923201Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3924621Z 14.6 The rights granted in the License Agreement may not be assigned or transferred by either you or Google without the prior written approval of the other party. Neither you nor Google shall be permitted to delegate their responsibilities or obligations under the License Agreement without the prior written approval of the other party.
+build	Setup Android SDK	2026-12-20T19:59:02.3926160Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3928583Z 14.7 The License Agreement, and your relationship with Google under the License Agreement, shall be governed by the laws of the State of California without regard to its conflict of laws provisions. You and Google agree to submit to the exclusive jurisdiction of the courts located within the county of Santa Clara, California to resolve any legal matter arising from the License Agreement. Notwithstanding this, you agree that Google shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any jurisdiction.
+build	Setup Android SDK	2026-12-20T19:59:02.3931114Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3931455Z Accept? (y/N): 
+build	Setup Android SDK	2026-12-20T19:59:02.3931744Z 7/7: License mips-android-sysimage-license:
+build	Setup Android SDK	2026-12-20T19:59:02.3932110Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.3934934Z MIPS Technologies, Inc. (“MIPS”) Internal Evaluation License Agreement for MIPS Android™ System Images for Android Software Development Kit (SDK): This Internal Evaluation License Agreement (this "Agreement") is entered into by and between MIPS and you (as an individual developer or a legal entity -- identified below as “Recipient”). MIPS shall make the Evaluation Software available to Recipient as described in accordance with the terms and conditions set forth below.
+build	Setup Android SDK	2026-12-20T19:59:02.3937003Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3939618Z By clicking on the “Accept” button, downloading, installing, or otherwise using the Evaluation Materials (defined below), you agree to be bound by the terms of this Agreement effective as of the date you click “Accept” (the “Effective Date”), and if doing so on behalf of an entity, you represent that you are authorized to bind the entity to the terms and conditions of this Agreement. If you do not agree to be bound by the terms and conditions of this Agreement, do not download, install, or use the Evaluation Materials.
+build	Setup Android SDK	2026-12-20T19:59:02.3942141Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3942355Z 1. DEFINITIONS. These terms shall have the following meanings:
+build	Setup Android SDK	2026-12-20T19:59:02.3942700Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3943442Z 1.1 “MIPS” shall mean MIPS Technologies, Inc., a Delaware corporation having a principal place of business at: 955 East Arques Ave., Sunnyvale, CA 94085
+build	Setup Android SDK	2026-12-20T19:59:02.3944137Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3944854Z 1.2 “Evaluation Software” shall mean MIPS Android™ emulator system images for Android Software Development Kit (SDK), as made available to Recipient.
+build	Setup Android SDK	2026-12-20T19:59:02.3945553Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3947069Z 1.3 “Evaluation Materials" means, collectively, the Evaluation Software (in source and/or object code form) and documentation (including, without limitation, any design documents, specifications, reference manuals, and other related materials) related to the Evaluation Software as made available to Recipient.
+build	Setup Android SDK	2026-12-20T19:59:02.3948652Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3953517Z 1.4 “Open Source Software” means any software that requires (as a condition of use, modification and/or distribution of such software) that such software or other software incorporated into, derived from or distributed with such software (a) be disclosed or distributed in source code form; or (b) be licensed by the user to third parties for the purpose of making and/or distributing derivative works; or (c) be redistributable at no charge. Open Source Software includes, without limitation, software licensed or distributed under any of the following licenses or distribution models, or licenses or distribution models substantially similar to any of the following: (a) GNU’s General Public License (GPL) or Lesser/Library GPL (LGPL), (b) the Artistic License (e.g., PERL), (c) the Mozilla Public License, (d) the Netscape Public License, (e) the Sun Community Source License (SCSL), (f) the Sun Industry Source License (SISL), (g) the Apache Software license and (h) the Common Public License (CPL).
+build	Setup Android SDK	2026-12-20T19:59:02.3958023Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3959511Z 1.5 “Pre-Release Materials” means “alpha” or “beta” designated pre-release features, which may not be fully functional, which MIPS may substantially modify in producing any production version of the Evaluation Materials, and/or which is still under development by MIPS and/or MIPS’ suppliers.
+build	Setup Android SDK	2026-12-20T19:59:02.3960840Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3963236Z 2. PURPOSE. MIPS desires to make the Evaluation Materials available to Recipient solely for Recipient's internal evaluation of the Evaluation Software to evaluate the desirability of cooperating with MIPS in developing products that are compatible with the Evaluation Software and/or to advise MIPS as to possible modifications to the Evaluation Software. Recipient may not disclose, distribute, modify (except to facilitate the above-mentioned internal evaluation), or make commercial use of the Evaluation Materials or any modifications of the Evaluation Materials.
+build	Setup Android SDK	2026-12-20T19:59:02.3965753Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3967530Z THE EVALUATION MATERIALS ARE PROVIDED FOR EVALUATION PURPOSES ONLY AND MAY NOT BE MODIFIED (EXCEPT TO FACILITATE THE INTERNAL EVALUATION) OR DISTRIBUTED BY RECIPIENT OR INCORPORATED INTO RECIPIENT’S PRODUCTS OR SOFTWARE. PLEASE CONTACT A MIPS SALES REPRESENTATIVE TO LEARN ABOUT THE AVAILABILITY AND COST OF A COMMERCIAL VERSION OF THE EVALUATION SOFTWARE.
+build	Setup Android SDK	2026-12-20T19:59:02.3969256Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3970392Z 3. TITLE. Title to the Evaluation Materials remains with MIPS or its suppliers. Recipient shall not mortgage, pledge or encumber the Evaluation Materials in any way. Recipient shall return all Evaluation Materials, keeping no copies, upon termination or expiration of this Agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.3971658Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3976467Z 4. LICENSE. MIPS grants Recipient a royalty-free, personal, nontransferable, nonexclusive license under its copyrights to use the Evaluation Software only for the purposes described in paragraph 2 above and only for a period beginning on the Effective Date and extending to the first anniversary of the Effective Date (the “Evaluation Period”). Unless otherwise communicated in writing by MIPS to Recipient, to the extent the Evaluation Software is provided in more than one delivery or release (each, a “Release”) the license grant in this Section 4 and the Evaluation Period shall apply to each Release, in which case the Evaluation Period shall begin on the date that the Release is made generally available and continue to the first anniversary of such date. Recipient may not make modifications to the Evaluation Software. Recipient shall not disassemble, reverse-engineer, or decompile any software that is not provided to Recipient in source code form.
+build	Setup Android SDK	2026-12-20T19:59:02.3980888Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3980908Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3982256Z EXCEPT AS PROVIDED HEREIN, NO OTHER LICENSE, EXPRESS OR IMPLIED, BY ESTOPPEL OR OTHERWISE, TO ANY OTHER MIPS INTELLECTUAL PROPERTY RIGHTS IS GRANTED TO THE RECIPIENT. OTHER THAN AS EXPLICITLY SET FORTH IN PARAGRAPH 2 ABOVE, NO RIGHT TO COPY, TO REPRODUCE, TO MODIFY, OR TO CREATE DERIVATIVE WORKS OF, THE EVALUATION MATERIALS IS GRANTED HEREIN.
+build	Setup Android SDK	2026-12-20T19:59:02.3983733Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3984752Z 5. NO OBLIGATION. Recipient shall have no duty to purchase or license any product from MIPS. MIPS and its suppliers shall have no obligation to provide support for, or develop a non-evaluation version of, the Evaluation Software or to license any version of it.
+build	Setup Android SDK	2026-12-20T19:59:02.3985874Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3990791Z 6. MODIFICATIONS. This Agreement does not obligate Recipient to provide MIPS with comments or suggestions regarding Evaluation Materials. However, should Recipient provide MIPS with comments or suggestions for the modification, correction, improvement or enhancement of (a) the Evaluation Materials or (b) MIPS products or processes which may embody the Evaluation Materials, then Recipient agrees to grant and hereby grants to MIPS a non-exclusive, irrevocable, worldwide, fully paid-up, royalty-free license, with the right to sublicense MIPS’ licensees and customers, under Recipient’s Intellectual property rights, to use and disclose such comments and suggestions in any manner MIPS chooses and to display, perform, copy, make, have made, use, sell, offer to sell, import, and otherwise dispose of MIPS’ and its sublicensee’s products embodying such comments and suggestions in any manner and via any media MIPS chooses, without reference to the source.
+build	Setup Android SDK	2026-12-20T19:59:02.3994946Z 
+build	Setup Android SDK	2026-12-20T19:59:02.3997129Z 7. WARRANTY DISCLAIMER. MIPS AND ITS SUPPLIERS MAKE NO WARRANTIES WITH RESPECT TO EVALUATION MATERIALS, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE, OR ANY IMPLIED WARRANTY OF NONINFRINGEMENT WITH RESPECT TO THIRD PARTY INTELLECTUAL PROPERTY. RECIPIENT ACKNOWLEDGES AND AGREES THAT THE EVALUATION MATERIALS ARE PROVIDED “AS IS,” WITHOUT WARRANTY OF ANY KIND.
+build	Setup Android SDK	2026-12-20T19:59:02.3999200Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4001574Z 8. LIMITATION OF LIABILITY. MIPS AND ITS SUPPLIERS SHALL NOT BE LIABLE FOR ANY PROPERTY DAMAGE, PERSONAL INJURY, LOSS OF PROFITS, INTERRUPTION OF BUSINESS OR FOR ANY DIRECT, INDIRECT, SPECIAL, CONSEQUENTIAL OR INCIDENTAL DAMAGES, HOWEVER CAUSED OR ALLEGED, WHETHER FOR BREACH OF WARRANTY, CONTRACT, STRICT LIABILITY OR OTHERWISE, INCLUDING WITHOUT LIMITATION, UNDER TORT OR OTHER LEGAL THEORY. MIPS AND ITS SUPPLIERS DISCLAIM ANY AND ALL LIABILITY, INCLUDING LIABILITY FOR INFRINGEMENT OF ANY INTELLECTUAL PROPERTY RIGHTS OF ANY KIND RELATING TO THE EVALUATION MATERIALS.
+build	Setup Android SDK	2026-12-20T19:59:02.4004073Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4004993Z 9. EXPIRATION. MIPS may terminate this Agreement immediately after a breach by Recipient or otherwise at MIPS’ reasonable discretion and upon five (5) business days’ notice to Recipient.
+build	Setup Android SDK	2026-12-20T19:59:02.4005857Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4006155Z 10. GENERAL.
+build	Setup Android SDK	2026-12-20T19:59:02.4006310Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4010659Z 10.1 Controlling Law. This Agreement shall be governed by California law excluding its choice of law rules. With the exception of MIPS’ rights to enforce its intellectual property rights and any confidentiality obligations under this Agreement or any licenses distributed with the Evaluation Materials, all disputes and any claims arising under or relating to this Agreement shall be subject to the exclusive jurisdiction and venue of the state and federal courts located in Santa Clara County, California. Each party hereby agrees to jurisdiction and venue in the courts set forth in the preceding sentence. The parties agree that the United Nations Convention on Contracts for the International Sale of Goods is specifically excluded from application to this Agreement. The parties consent to the personal jurisdiction of the above courts.
+build	Setup Android SDK	2026-12-20T19:59:02.4014379Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4016332Z 10.2 Remedies. Recipient acknowledges and agrees that any breach of confidentiality obligations under this Agreement or any licenses distributed with the Evaluation Materials, as well as any disclosure, commercialization, or public use of the Evaluation Materials, would cause irreparable injury to MIPS, and therefore Recipient agrees to consent to, and hereby consents to, the grant of an injunction by any court of competent jurisdiction in the event of an actual or threatened breach.
+build	Setup Android SDK	2026-12-20T19:59:02.4018622Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4020855Z 10.3 Assignment. Recipient may not delegate, assign or transfer this Agreement, the license granted or any of Recipient’s rights, obligations, or duties hereunder, expressly, by implication, by operation of law, by way of merger (regardless of whether Recipient is the surviving entity) or acquisition, or otherwise and any attempt to do so, without MIPS’ express prior written consent, shall be ineffective, null and void. MIPS may freely assign this Agreement, and its rights and obligations hereunder, in its sole discretion.
+build	Setup Android SDK	2026-12-20T19:59:02.4023100Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4024877Z 10.4 Entire Agreement. This Agreement constitutes the entire agreement between Recipient and MIPS and supersedes in their entirety any and all oral or written agreements previously existing between Recipient and MIPS with respect to the subject matter hereof. This Agreement may only be amended or supplemented by a writing that refers explicitly to this Agreement and that is signed or otherwise accepted by duly authorized representatives of Recipient and MIPS.
+build	Setup Android SDK	2026-12-20T19:59:02.4026850Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4028840Z 10.5 Severability. In the event that any provision of this Agreement is finally adjudicated to be unenforceable or invalid under any applicable law, such unenforceability or invalidity shall not render this Agreement unenforceable or invalid as a whole, and, in such event, such unenforceable or invalid provision shall be interpreted so as to best accomplish the objectives of such provision within the limits of applicable law or applicable court decisions.
+build	Setup Android SDK	2026-12-20T19:59:02.4030826Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4036779Z 10.6 Export Regulations / Export Control. Recipient shall not export, either directly or indirectly, any product, service or technical data or system incorporating the Evaluation Materials without first obtaining any required license or other necessary approval from the U.S. Department of Commerce or any other governing agency or department of the United States Government. In the event any product is exported from the United States or re-exported from a foreign destination by Recipient, Recipient shall ensure that the distribution and export/re-export or import of the product is in compliance with all applicable laws, regulations, orders, or other restrictions of the U.S. Export Administration Regulations and the appropriate foreign government. Recipient agrees that neither it nor any of its subsidiaries will export/re-export any technical data, process, product, or service, directly or indirectly, to any country for which the United States government or any agency thereof or the foreign government from where it is shipping requires an export license, or other governmental approval, without first obtaining such license or approval. Recipient also agrees to implement measures to ensure that foreign national employees are authorized to receive any information controlled by U.S. export control laws. An export is "deemed" to take place when information is released to a foreign national wherever located.
+build	Setup Android SDK	2026-12-20T19:59:02.4063400Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4067367Z 10.7 Special Terms for Pre-Release Materials. If so indicated in the description of the Evaluation Software, the Evaluation Software may contain Pre-Release Materials. Recipient hereby understands, acknowledges and agrees that: (i) Pre-Release Materials may not be fully tested and may contain bugs or errors; (ii) Pre-Release materials are not suitable for commercial release in their current state; (iii) regulatory approvals for Pre-Release Materials (such as UL or FCC) have not been obtained, and Pre-Release Materials may therefore not be certified for use in certain countries or environments or may not be suitable for certain applications and (iv) MIPS can provide no assurance that it will ever produce or make generally available a production version of the Pre-Release Materials . MIPS is not under any obligation to develop and/or release or offer for sale or license a final product based upon the Pre-Release Materials and may unilaterally elect to abandon the Pre-Release Materials or any such development platform at any time and without any obligation or liability whatsoever to Recipient or any other person.
+build	Setup Android SDK	2026-12-20T19:59:02.4070860Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4071597Z ANY PRE-RELEASE MATERIALS ARE NON-QUALIFIED AND, AS SUCH, ARE PROVIDED “AS IS” AND “AS AVAILABLE”, POSSIBLY WITH FAULTS, AND WITHOUT REPRESENTATION OR WARRANTY OF ANY KIND.
+build	Setup Android SDK	2026-12-20T19:59:02.4072171Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4073907Z 10.8 Open Source Software. In the event Open Source software is included with Evaluation Software, such Open Source software is licensed pursuant to the applicable Open Source software license agreement identified in the Open Source software comments in the applicable source code file(s) and/or file header as indicated in the Evaluation Software. Additional detail may be available (where applicable) in the accompanying on-line documentation. With respect to the Open Source software, nothing in this Agreement limits any rights under, or grants rights that supersede, the terms of any applicable Open Source software license agreement.
+build	Setup Android SDK	2026-12-20T19:59:02.4076014Z ---------------------------------------
+build	Setup Android SDK	2026-12-20T19:59:02.4076275Z Accept? (y/N): All SDK package licenses accepted
+build	Setup Android SDK	2026-12-20T19:59:02.4076445Z 
+build	Setup Android SDK	2026-12-20T19:59:02.4076612Z [command]/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager tools
+build	Setup Android SDK	2026-12-20T19:59:03.0412267Z Loading package information...                                                  
+build	Setup Android SDK	2026-12-20T19:59:03.1340277Z Loading local repository...                                                     
+build	Setup Android SDK	2026-12-20T19:59:03.1341388Z [                                       ] 3% Loading local repository...        
+build	Setup Android SDK	2026-12-20T19:59:03.1412825Z [                                       ] 3% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.3875159Z [=                                      ] 3% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.5045955Z [=                                      ] 4% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.5328233Z [=                                      ] 5% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.5766506Z [==                                     ] 5% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.6518888Z [==                                     ] 6% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.7279202Z [==                                     ] 7% Fetch remote repository...         
+build	Setup Android SDK	2026-12-20T19:59:03.7318950Z [==                                     ] 7% Computing updates...               
+build	Setup Android SDK	2026-12-20T19:59:03.7381696Z [===                                    ] 8% Computing updates...               
+build	Setup Android SDK	2026-12-20T19:59:03.7388802Z [===                                    ] 10% Computing updates...              
+build	Setup Android SDK	2026-12-20T19:59:03.7392135Z                                                                                 
+build	Setup Android SDK	2026-12-20T19:59:03.7392677Z Warning: Failed to find package 'tools'
+build	Setup Android SDK	2026-12-20T19:59:03.7719220Z /home/runner/work/_actions/android-actions/setup-android/v3/dist/index.js:1823
+build	Setup Android SDK	2026-12-20T19:59:03.7720194Z                 error = new Error(`The process '${this.toolPath}' failed with exit code ${this.processExitCode}`);
+build	Setup Android SDK	2026-12-20T19:59:03.7720761Z                         ^
+build	Setup Android SDK	2026-12-20T19:59:03.7720883Z 
+build	Setup Android SDK	2026-12-20T19:59:03.7721133Z Error: The process '/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager' failed with exit code 1
+build	Setup Android SDK	2026-12-20T19:59:03.7721980Z     at ExecState._setResult (/home/runner/work/_actions/android-actions/setup-android/v3/dist/index.js:1823:25)
+build	Setup Android SDK	2026-12-20T19:59:03.7722652Z     at ExecState.CheckComplete (/home/runner/work/_actions/android-actions/setup-android/v3/dist/index.js:1806:18)
+build	Setup Android SDK	2026-12-20T19:59:03.7723393Z     at ChildProcess.<anonymous> (/home/runner/work/_actions/android-actions/setup-android/v3/dist/index.js:1700:27)
+build	Setup Android SDK	2026-12-20T19:59:03.7723844Z     at ChildProcess.emit (node:events:514:28)
+build	Setup Android SDK	2026-12-20T19:59:03.7724118Z     at maybeClose (node:internal/child_process:1172:16)
+build	Setup Android SDK	2026-12-20T19:59:03.7724441Z     at ChildProcess._handle.onexit (node:internal/child_process:335:5)
+build	Setup Android SDK	2026-12-20T19:59:03.7724660Z 
+build	Setup Android SDK	2026-12-20T19:59:03.7724731Z Node.js v24.22.1
+build	Setup Android SDK	2026-12-20T19:59:03.7806711Z [===                                    ] 10% Computing updates...              
