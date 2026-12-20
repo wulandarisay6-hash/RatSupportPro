@@ -1,0 +1,10 @@
+.env
+server/.env
+server/data/database.json
+node_modules/
+.gradle/
+build/
+*/build/
+*.apk
+*.aab
+local.properties

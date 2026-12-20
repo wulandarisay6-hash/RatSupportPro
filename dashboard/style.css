@@ -1,0 +1,199 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #e8eefc;
+  font-family: Arial, sans-serif;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 230px;
+  background: #111a2e;
+  padding: 25px;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+}
+
+.sidebar h2 span {
+  color: #36d6ad;
+}
+
+.sidebar p {
+  color: #8190a9;
+  font-size: 11px;
+}
+
+nav {
+  display: grid;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+nav a {
+  color: #d4def0;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  background: #25324b;
+}
+
+.logout {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+}
+
+main {
+  margin-left: 230px;
+  padding: 30px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header p, .panel p {
+  color: #94a4bd;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.stat, .panel, .login-card {
+  background: #151f34;
+  border: 1px solid #273752;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.stat span {
+  color: #9aabc5;
+}
+
+.stat strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 30px;
+}
+
+.panel {
+  margin-bottom: 22px;
+}
+
+button {
+  background: #16b994;
+  color: #071b17;
+  border: 0;
+  padding: 12px 18px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  padding: 13px;
+  margin: 12px 0;
+  color: white;
+  background: #0b1427;
+  border: 1px solid #34435e;
+  border-radius: 7px;
+}
+
+#pairCode {
+  color: #36d6ad;
+  letter-spacing: 7px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  min-width: 600px;
+}
+
+th, td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #273752;
+}
+
+th {
+  color: #91a4c1;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.login-card {
+  max-width: 430px;
+  margin: 100px auto;
+}
+
+.login-card h1 {
+  font-size: 24px;
+}
+
+#loginError {
+  color: #ff7373;
+}
+
+.logout {
+  background: #34435e;
+  color: white;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media(max-width:750px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  .sidebar nav {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 15px;
+  }
+  .logout {
+    position: static;
+  }
+  main {
+    margin: 0;
+    padding: 15px;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  .login-card {
+    margin: 30px auto;
+  }
+}

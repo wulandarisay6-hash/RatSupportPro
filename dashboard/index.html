@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RatSupport Pro Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sidebar">
+  <h2>RAT<span>SUPPORT</span></h2>
+  <p>PRO ADMIN PANEL</p>
+  <nav>
+    <a href="#dashboard">Overview</a>
+    <a href="#devices">Devices</a>
+    <a href="#licenses">Licenses</a>
+  </nav>
+  <button id="logout" class="logout">Sign out</button>
+</div>
+
+<main>
+  <section id="login">
+    <div class="login-card">
+      <h1>Administrator Login</h1>
+      <p>Secure device management</p>
+      <input id="username" placeholder="Username" value="admin">
+      <input id="password" type="password" placeholder="Password">
+      <button id="loginBtn">Sign in</button>
+      <p id="loginError"></p>
+    </div>
+  </section>
+
+  <section id="dashboard" class="hidden">
+    <header>
+      <div>
+        <h1>Dashboard</h1>
+        <p>Authorized device management</p>
+      </div>
+      <span id="connection">Disconnected</span>
+    </header>
+
+    <div class="stats">
+      <div class="stat"><span>Total devices</span><strong id="total">0</strong></div>
+      <div class="stat"><span>Online</span><strong id="online">0</strong></div>
+      <div class="stat"><span>Offline</span><strong id="offline">0</strong></div>
+    </div>
+
+    <div class="panel">
+      <h2>Device pairing</h2>
+      <p>Generate a one-time enrollment code. It expires after 10 minutes.</p>
+      <button id="pairBtn">Generate pairing code</button>
+      <h2 id="pairCode"></h2>
+    </div>
+
+    <div class="panel" id="devices">
+      <h2>Registered devices</h2>
+      <button id="refreshBtn">Refresh</button>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th>Name</th><th>Model</th><th>Status</th>
+            <th>Battery</th><th>Last seen</th><th>Action</th>
+          </tr></thead>
+          <tbody id="deviceRows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel" id="licenses">
+      <h2>License management</h2>
+      <input id="customer" placeholder="Customer name">
+      <select id="licenseType">
+        <option value="monthly">Monthly (30 days)</option>
+        <option value="lifetime">Lifetime</option>
+      </select>
+      <button id="licenseBtn">Create license</button>
+      <pre id="licenseResult"></pre>
+      <div id="licenseRows"></div>
+    </div>
+  </section>
+</main>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
